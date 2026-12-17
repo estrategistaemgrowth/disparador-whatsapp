@@ -1,0 +1,7 @@
+Olá, {{nome}}! 👋
+
+Tudo bem?
+
+{{mensagem}}
+
+Qualquer dúvida, estou à disposição! 😊
